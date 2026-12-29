@@ -89,7 +89,7 @@ const GentlemanLadyPage = () => {
       <div className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://readdy.ai/api/search-image?query=elegant%20Christian%20couple%20portrait%20showing%20character%20and%20strength%2C%20sophisticated%20professional%20photography%2C%20warm%20natural%20lighting%20with%20golden%20glow%2C%20faith-based%20relationship%20displaying%20mutual%20respect%2C%20modern%20luxury%20aesthetic%20with%20refined%20style%2C%20genuine%20connection%20and%20partnership%2C%20warm%20amber%20and%20golden%20tones%20throughout%2C%20simple%20clean%20background%20with%20soft%20focus&width=1920&height=1080&seq=gentleman-lady-hero&orientation=landscape"
+            src="/media/photos/romantic-christian-couple-portrait-in-7af9.webp"
             alt="Gentleman & Lady"
             className="w-full h-full object-cover object-top"
           />
@@ -130,7 +130,7 @@ const GentlemanLadyPage = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-burgundy-600/30 to-gold-500/30 rounded-[3rem] blur-2xl"></div>
                 <div className="relative w-full h-[600px]">
                   <img
-                    src="https://readdy.ai/api/search-image?query=confident%20Christian%20gentleman%20in%20elegant%20attire%20portrait%2C%20strong%20faithful%20man%20with%20genuine%20smile%2C%20warm%20natural%20lighting%20creating%20depth%2C%20sophisticated%20masculine%20style%20with%20attention%20to%20detail%2C%20faith-based%20leadership%20radiating%20strength%2C%20modern%20professional%20aesthetic%20with%20refined%20look%2C%20genuine%20strength%20and%20compassion%2C%20warm%20golden%20tones%20throughout%2C%20clean%20simple%20background%20in%20neutral%20colors&width=800&height=1000&seq=gentleman-hero&orientation=portrait"
+                    src="/media/photos/confident-christian-gentleman-in-elegant-2ffa.webp"
                     alt="Being a Gentleman"
                     className="relative rounded-[3rem] shadow-2xl w-full h-full object-cover"
                   />
@@ -209,7 +209,7 @@ const GentlemanLadyPage = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-blush-500/30 to-gold-500/30 rounded-[3rem] blur-2xl"></div>
                 <div className="relative w-full h-[600px]">
                   <img
-                    src="https://readdy.ai/api/search-image?query=elegant%20Christian%20woman%20portrait%20with%20graceful%20presence%2C%20faithful%20lady%20with%20warm%20genuine%20smile%2C%20warm%20natural%20lighting%20creating%20soft%20glow%2C%20sophisticated%20feminine%20style%20with%20elegant%20attire%2C%20faith-based%20strength%20radiating%20confidence%2C%20modern%20professional%20aesthetic%20with%20refined%20elegance%2C%20genuine%20grace%20and%20compassion%2C%20warm%20golden%20tones%20throughout%2C%20clean%20simple%20background%20in%20neutral%20colors&width=800&height=1000&seq=lady-hero&orientation=portrait"
+                    src="/media/photos/elegant-christian-woman-portrait-graceful-047b.webp"
                     alt="Being an Ideal Lady"
                     className="relative rounded-[3rem] shadow-2xl w-full h-full object-cover"
                   />

@@ -41,7 +41,7 @@ const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3 cursor-pointer">
             <img
-              src="https://public.readdy.ai/ai/img_res/4804859f-0a32-4433-b009-5de61fc56630.png"
+              src="/media/photos/4804859f-0a32-4433-b009-5de61fc56630.webp"
               alt="Better Together"
               className="h-12 w-12 object-contain"
             />

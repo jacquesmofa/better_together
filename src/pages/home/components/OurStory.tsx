@@ -8,35 +8,35 @@ const OurStory = () => {
       date: '2019',
       title: 'First Meeting',
       description: 'God orchestrated our paths to cross in the most beautiful way. From the first conversation, we knew there was something special about our connection.',
-      image: 'https://readdy.ai/api/search-image?query=romantic%20couple%20first%20meeting%20moment%2C%20warm%20coffee%20shop%20atmosphere%2C%20soft%20natural%20lighting%2C%20genuine%20smiles%20and%20laughter%2C%20elegant%20casual%20style%2C%20intimate%20conversation%2C%20faith-based%20connection%2C%20modern%20lifestyle%20photography%2C%20warm%20tones%2C%20simple%20clean%20background&width=600&height=400&seq=timeline-1&orientation=landscape',
+      image: '/media/photos/romantic-couple-first-meeting-moment-4b0d.webp',
     },
     {
       date: '2020',
       title: 'Growing in Faith Together',
       description: 'Through prayer, worship, and studying God\'s Word together, our relationship deepened. We learned to put Christ at the center of everything we do.',
-      image: 'https://readdy.ai/api/search-image?query=Christian%20couple%20praying%20together%2C%20holding%20hands%20in%20prayer%2C%20peaceful%20serene%20atmosphere%2C%20soft%20window%20light%2C%20Bible%20open%20on%20table%2C%20spiritual%20intimacy%2C%20warm%20golden%20tones%2C%20faith-based%20relationship%2C%20elegant%20simple%20setting%2C%20devotional%20time&width=600&height=400&seq=timeline-2&orientation=landscape',
+      image: '/media/photos/christian-couple-praying-together-holding-de41.webp',
     },
     {
       date: '2021',
       title: 'Move to Canada',
       description: 'A new chapter began as we moved to Canada, trusting God\'s plan for our lives. This journey strengthened our faith and commitment to each other.',
-      image: 'https://readdy.ai/api/search-image?query=couple%20starting%20new%20life%20adventure%2C%20moving%20to%20new%20city%2C%20hopeful%20optimistic%20atmosphere%2C%20modern%20urban%20background%2C%20warm%20embrace%2C%20excited%20expressions%2C%20elegant%20lifestyle%20photography%2C%20soft%20natural%20lighting%2C%20clean%20simple%20background%2C%20romantic%20moment&width=600&height=400&seq=timeline-3&orientation=landscape',
+      image: '/media/photos/couple-starting-new-life-adventure-e1ba.webp',
     },
     {
       date: '2023',
       title: 'Ministry Launch',
       description: 'God called us to share our journey and help others build Christ-centered relationships. Better Together was born from our desire to glorify Him.',
-      image: 'https://readdy.ai/api/search-image?query=couple%20leading%20worship%20ministry%2C%20speaking%20to%20small%20group%2C%20warm%20community%20atmosphere%2C%20faith-based%20gathering%2C%20inspirational%20moment%2C%20modern%20church%20setting%2C%20soft%20lighting%2C%20genuine%20connection%2C%20elegant%20professional%20photography%2C%20simple%20clean%20background&width=600&height=400&seq=timeline-4&orientation=landscape',
+      image: '/media/photos/couple-leading-worship-ministry-speaking-ea3e.webp',
     },
   ];
 
   const gallery = [
-    'https://readdy.ai/api/search-image?query=elegant%20Christian%20couple%20outdoor%20date%2C%20walking%20together%20in%20beautiful%20park%2C%20autumn%20golden%20hour%20lighting%2C%20romantic%20atmosphere%2C%20holding%20hands%2C%20genuine%20smiles%2C%20faith-based%20relationship%2C%20luxury%20lifestyle%20aesthetic%2C%20soft%20focus%20background%2C%20warm%20tones&width=500&height=600&seq=gallery-1&orientation=portrait',
-    'https://readdy.ai/api/search-image?query=couple%20worship%20prayer%20session%20together%2C%20intimate%20spiritual%20moment%2C%20soft%20candlelight%20atmosphere%2C%20peaceful%20serene%20setting%2C%20hands%20raised%20in%20worship%2C%20faith-based%20devotion%2C%20warm%20golden%20lighting%2C%20elegant%20simple%20background%2C%20genuine%20emotion&width=600&height=400&seq=gallery-2&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=romantic%20couple%20cooking%20together%20in%20modern%20kitchen%2C%20laughing%20and%20enjoying%20time%2C%20warm%20home%20atmosphere%2C%20natural%20window%20light%2C%20elegant%20casual%20style%2C%20genuine%20connection%2C%20lifestyle%20photography%2C%20clean%20simple%20background%2C%20warm%20tones&width=500&height=600&seq=gallery-3&orientation=portrait',
-    'https://readdy.ai/api/search-image?query=Christian%20couple%20reading%20Bible%20together%2C%20cozy%20home%20setting%2C%20soft%20morning%20light%2C%20peaceful%20atmosphere%2C%20coffee%20cups%20on%20table%2C%20intimate%20study%20time%2C%20faith-based%20relationship%2C%20warm%20tones%2C%20elegant%20simple%20decor%2C%20genuine%20devotion&width=600&height=400&seq=gallery-4&orientation=landscape',
-    'https://readdy.ai/api/search-image?query=elegant%20couple%20dressed%20up%20for%20special%20occasion%2C%20sophisticated%20romantic%20photography%2C%20warm%20evening%20lighting%2C%20genuine%20smiles%2C%20luxury%20aesthetic%2C%20faith-based%20relationship%2C%20modern%20glamorous%20style%2C%20soft%20focus%20background%2C%20warm%20tones&width=500&height=600&seq=gallery-5&orientation=portrait',
-    'https://readdy.ai/api/search-image?query=couple%20enjoying%20outdoor%20picnic%2C%20beautiful%20natural%20setting%2C%20soft%20afternoon%20sunlight%2C%20romantic%20atmosphere%2C%20laughing%20together%2C%20elegant%20casual%20style%2C%20faith-based%20relationship%2C%20warm%20tones%2C%20simple%20clean%20background%2C%20genuine%20joy&width=600&height=400&seq=gallery-6&orientation=landscape',
+    '/media/photos/elegant-christian-couple-outdoor-date-734c.webp',
+    '/media/photos/couple-worship-prayer-session-together-d5d3.webp',
+    '/media/photos/romantic-couple-cooking-together-in-491e.webp',
+    '/media/photos/christian-couple-reading-bible-together-da8e.webp',
+    '/media/photos/elegant-couple-dressed-up-for-889d.webp',
+    '/media/photos/couple-enjoying-outdoor-picnic-beautiful-b248.webp',
   ];
 
   return (
@@ -176,7 +176,7 @@ const OurStory = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-burgundy-600 to-gold-500 rounded-full blur-xl opacity-30"></div>
               <div className="relative w-48 h-48 mx-auto rounded-full border-4 border-gold-500 overflow-hidden shadow-xl">
                 <img
-                  src="https://readdy.ai/api/search-image?query=professional%20portrait%20of%20confident%20Christian%20man%2C%20warm%20genuine%20smile%2C%20elegant%20business%20casual%20attire%2C%20soft%20studio%20lighting%2C%20faith-based%20leader%2C%20sophisticated%20modern%20style%2C%20clean%20simple%20background%2C%20warm%20tones%2C%20approachable%20demeanor&width=400&height=400&seq=jacques-bio&orientation=squarish"
+                  src="/media/photos/professional-portrait-of-confident-christian-a4e4.webp"
                   alt="Jacques Mofa"
                   className="w-full h-full object-cover"
                 />
@@ -195,7 +195,7 @@ const OurStory = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-blush-500 to-gold-500 rounded-full blur-xl opacity-30"></div>
               <div className="relative w-48 h-48 mx-auto rounded-full border-4 border-blush-400 overflow-hidden shadow-xl">
                 <img
-                  src="https://readdy.ai/api/search-image?query=professional%20portrait%20of%20elegant%20Christian%20woman%2C%20warm%20genuine%20smile%2C%20sophisticated%20feminine%20style%2C%20soft%20studio%20lighting%2C%20faith-based%20leader%2C%20graceful%20demeanor%2C%20clean%20simple%20background%2C%20warm%20tones%2C%20approachable%20presence&width=400&height=400&seq=sweetness-bio&orientation=squarish"
+                  src="/media/photos/professional-portrait-of-elegant-christian-dac0.webp"
                   alt="Kendra Netam Maeva Leslie"
                   className="w-full h-full object-cover"
                 />

@@ -15,7 +15,7 @@ const HeroSection = () => {
       {/* Background with gradient overlay */}
       <div className="absolute inset-0">
         <img
-          src="https://readdy.ai/api/search-image?query=elegant%20romantic%20couple%20in%20love%20standing%20together%20in%20soft%20natural%20lighting%20with%20warm%20golden%20hour%20glow%2C%20sophisticated%20modern%20lifestyle%20photography%2C%20intimate%20moment%2C%20soft%20focus%20dreamy%20atmosphere%2C%20luxury%20aesthetic%2C%20gentle%20embrace%2C%20peaceful%20serene%20background%20with%20bokeh%20effect&width=1920&height=1080&seq=hero-couple-bg&orientation=landscape"
+          src="/media/photos/elegant-romantic-couple-in-love-09ba.webp"
           alt="Jacques and Sweetness"
           className="w-full h-full object-cover object-top"
         />
@@ -38,7 +38,7 @@ const HeroSection = () => {
             <div className="relative">
               <div className="absolute inset-0 bg-gradient-to-br from-burgundy-600/30 to-gold-500/30 rounded-[3rem] blur-2xl"></div>
               <img
-                src="https://readdy.ai/api/search-image?query=beautiful%20elegant%20Christian%20couple%20portrait%2C%20sophisticated%20romantic%20photography%2C%20warm%20loving%20embrace%2C%20soft%20natural%20lighting%2C%20luxury%20lifestyle%20aesthetic%2C%20genuine%20smiles%2C%20faith-based%20relationship%2C%20modern%20glamorous%20style%2C%20intimate%20connection%2C%20professional%20photography&width=600&height=800&seq=hero-couple-portrait&orientation=portrait"
+                src="/media/photos/beautiful-elegant-christian-couple-portrait-43d7.webp"
                 alt="Jacques and Sweetness"
                 className="relative rounded-[3rem] shadow-2xl w-full h-auto object-cover"
               />

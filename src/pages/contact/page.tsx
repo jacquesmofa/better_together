@@ -65,7 +65,7 @@ const ContactPage = () => {
       <div className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://readdy.ai/api/search-image?query=peaceful%20prayer%20hands%20reaching%20toward%20heaven%2C%20warm%20divine%20light%20streaming%20down%2C%20spiritual%20connection%20atmosphere%2C%20faith-based%20communication%20concept%2C%20golden%20rays%20of%20light%2C%20serene%20peaceful%20setting%2C%20warm%20amber%20and%20golden%20tones%20throughout%2C%20simple%20clean%20background%2C%20inspirational%20religious%20photography&width=1920&height=1080&seq=contact-hero&orientation=landscape"
+            src="/media/photos/peaceful-prayer-hands-reaching-toward-3f84.webp"
             alt="Contact"
             className="w-full h-full object-cover object-top"
           />

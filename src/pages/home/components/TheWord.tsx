@@ -183,7 +183,7 @@ const TheWord = () => {
             <div className="grid grid-cols-1 lg:grid-cols-2">
               <div className="relative h-80 lg:h-auto">
                 <img
-                  src="https://readdy.ai/api/search-image?query=elegant%20open%20Bible%20on%20wooden%20table%2C%20soft%20morning%20light%20streaming%20through%20window%2C%20peaceful%20devotional%20setting%2C%20warm%20golden%20tones%2C%20simple%20clean%20background%2C%20spiritual%20atmosphere%2C%20high%20quality%20photography%2C%20gentle%20shadows&width=800&height=600&seq=bible-reading&orientation=landscape"
+                  src="/media/photos/elegant-open-bible-on-wooden-cd10.webp"
                   alt="Bible Reading"
                   className="w-full h-full object-cover"
                 />

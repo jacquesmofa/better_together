@@ -132,7 +132,7 @@ const TheWordPage = () => {
       <div className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://readdy.ai/api/search-image?query=open%20Bible%20on%20wooden%20altar%20with%20dramatic%20light%20rays%20streaming%20from%20above%2C%20sacred%20spiritual%20atmosphere%20with%20golden%20divine%20light%2C%20peaceful%20church%20or%20prayer%20room%20setting%2C%20warm%20golden%20and%20amber%20tones%20throughout%2C%20soft%20focus%20background%20creating%20depth%2C%20professional%20religious%20photography%20with%20cinematic%20quality%2C%20simple%20clean%20composition%20highlighting%20the%20Bible%2C%20spiritual%20reverence%20and%20holiness&width=1920&height=1080&seq=theword-hero&orientation=landscape"
+            src="/media/photos/open-bible-on-wooden-altar-ff0a.webp"
             alt="The Word"
             className="w-full h-full object-cover object-top"
           />
@@ -362,7 +362,7 @@ const TheWordPage = () => {
               <div className="grid grid-cols-1 lg:grid-cols-2">
                 <div className="relative h-96 lg:h-auto">
                   <img
-                    src="https://readdy.ai/api/search-image?query=elegant%20open%20Bible%20on%20wooden%20table%20with%20reading%20plan%20notebook%2C%20soft%20morning%20light%20streaming%20through%20window%20creating%20warm%20glow%2C%20peaceful%20devotional%20setting%20with%20coffee%20cup%2C%20warm%20golden%20tones%20throughout%20scene%2C%20simple%20clean%20background%20with%20minimal%20decor%2C%20spiritual%20atmosphere%20of%20daily%20study%2C%20high%20quality%20professional%20photography%2C%20gentle%20shadows%20and%20highlights&width=1000&height=800&seq=bible-reading&orientation=landscape"
+                    src="/media/photos/elegant-open-bible-on-wooden-3181.webp"
                     alt="Bible Reading"
                     className="w-full h-full object-cover"
                   />
